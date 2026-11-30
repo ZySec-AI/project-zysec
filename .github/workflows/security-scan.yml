@@ -15,7 +15,7 @@ permissions:
 # including Gitleaks, lives in _reusable-security.yml.
 jobs:
   scan:
-    uses: ZySec-AI/.github/.github/workflows/_reusable-security.yml@develop
+    uses: ZySec-AI/platform-automation/.github/workflows/_reusable-security.yml@develop
     with:
       auto_detect: true
     secrets: inherit

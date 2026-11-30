@@ -14,7 +14,7 @@ jobs:
     if: |
       !contains(github.event.issue.labels.*.name, 'agent:skip') &&
       !contains(github.event.issue.labels.*.name, 'agent:reviewed')
-    uses: ZySec-AI/.github/.github/workflows/_reusable-code-review.yml@develop
+    uses: ZySec-AI/platform-automation/.github/workflows/_reusable-code-review.yml@develop
     secrets:
       LLM_PROVIDER: ${{ secrets.LLM_PROVIDER }}
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}

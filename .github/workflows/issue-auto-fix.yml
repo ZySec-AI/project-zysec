@@ -12,7 +12,7 @@ permissions:
 jobs:
   fix:
     if: github.event.label.name == 'agent:ready-for-dev'
-    uses: ZySec-AI/.github/.github/workflows/_reusable-code-review.yml@develop
+    uses: ZySec-AI/platform-automation/.github/workflows/_reusable-code-review.yml@develop
     secrets:
       LLM_PROVIDER: ${{ secrets.LLM_PROVIDER }}
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}

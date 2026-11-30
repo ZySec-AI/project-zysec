@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   gates:
-    uses: ZySec-AI/.github/.github/workflows/_reusable-quality.yml@develop
+    uses: ZySec-AI/platform-automation/.github/workflows/_reusable-quality.yml@develop
     secrets: inherit
     with:
       auto_detect: true
