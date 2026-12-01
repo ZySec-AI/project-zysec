@@ -3,7 +3,7 @@
 # PURPOSE:  Delegates to the org-level reusable workflow which auto-deletes
 #           any label or milestone that deviates from the canonical standard
 #           and opens a guide issue for the creator.
-# MANAGED:  Do not edit — synced from ZySec-AI/.github/workflow-templates/
+# MANAGED:  Do not edit — synced from ZySec-AI/platform-automation/workflow-templates/
 # =============================================================================
 name: Enforce Label & Milestone Standards
 
@@ -19,4 +19,5 @@ permissions:
 
 jobs:
   enforce:
-    uses: ZySec-AI/.github/.github/workflows/_reusable-enforce-standards.yml@develop
+    uses: ZySec-AI/platform-automation/.github/workflows/_reusable-enforce-standards.yml@develop
+    secrets: inherit

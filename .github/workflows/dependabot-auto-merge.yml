@@ -1,4 +1,4 @@
-# Thin wrapper. The logic lives in ZySec-AI/.github so it is fixed in one place.
+# Thin wrapper. The logic lives in ZySec-AI/platform-automation so it is fixed in one place.
 name: Dependabot Auto-Merge
 
 on:
@@ -11,5 +11,5 @@ permissions:
 
 jobs:
   auto-merge:
-    uses: ZySec-AI/.github/.github/workflows/_reusable-dependabot-auto-merge.yml@develop
+    uses: ZySec-AI/platform-automation/.github/workflows/_reusable-dependabot-auto-merge.yml@develop
     secrets: inherit
