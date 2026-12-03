@@ -15,7 +15,7 @@ jobs:
   fast-security:
     name: Fast Security Gate (hotfix)
     if: contains(github.event.pull_request.labels.*.name, 'hotfix')
-    uses: ZySec-AI/.github/.github/workflows/_reusable-security.yml@develop
+    uses: ZySec-AI/platform-automation/.github/workflows/_reusable-security.yml@develop
     with:
       auto_detect: true
       fast-mode: true
@@ -24,7 +24,7 @@ jobs:
   full-security:
     name: Full Security Gate (non-hotfix)
     if: "!contains(github.event.pull_request.labels.*.name, 'hotfix')"
-    uses: ZySec-AI/.github/.github/workflows/_reusable-security.yml@develop
+    uses: ZySec-AI/platform-automation/.github/workflows/_reusable-security.yml@develop
     with:
       auto_detect: true
       fast-mode: false

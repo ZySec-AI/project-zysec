@@ -2,6 +2,7 @@ name: License Compatibility Check
 
 on:
   pull_request:
+    branches: [stage, release]
     types: [opened, synchronize, reopened]
 
 permissions:
